@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Мой список задач</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div class="header-icon" aria-hidden="true">☀️</div>
+      <h1>Мой список задач</h1>
+      <p>Небольшие шаги — большие результаты</p>
+    </header>
+
+    <section class="card" aria-label="Список задач">
+      <form class="task-form" id="taskForm">
+        <label class="visually-hidden" for="taskInput">Новая задача</label>
+        <input
+          class="task-input"
+          id="taskInput"
+          type="text"
+          placeholder="Что нужно сделать?"
+          maxlength="150"
+          autocomplete="off"
+        />
+        <button class="add-button" type="submit">Добавить</button>
+      </form>
+
+      <div class="list-heading">
+        <h2>Ваши задачи</h2>
+        <span class="task-count" id="taskCount">Всего: 0</span>
+      </div>
+
+      <ul class="task-list" id="taskList" aria-live="polite"></ul>
+
+      <p class="empty-state" id="emptyState">
+        Пока здесь пусто.<br />
+        Добавьте свою первую задачу ☕
+      </p>
+
+      <footer class="footer">
+        <span id="remainingCount">Осталось выполнить: 0</span>
+        <button class="clear-button" id="clearCompleted" type="button">
+          Удалить выполненные
+        </button>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
